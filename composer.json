@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-sec",
   "description": "The SEC's EDGAR as a symfony-remote: a company's filings with the second each was accepted, its results among them, and the company behind a ticker",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
